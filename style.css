@@ -32,7 +32,7 @@ body {
 }
 
 /* Visible Focus Indicator for Tab Navigation */
-element:focus-visible,
+*:focus-visible,
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
